@@ -1,0 +1,4 @@
+row_number,original_name,original_email,reason
+7,Invalid User,not-an-email,Invalid email format
+8,,missingname@example.com,Empty name
+11,Empty Email,,Empty email
